@@ -100,7 +100,7 @@ jobs:
         with:
           command: buildozer -v android debug
           workdir: .
-          image: kivy/buildozer:stable   # <-- PERBAIKAN DI SINI
+          image: kivy/buildozer:latest   # <-- PERBAIKAN DI SINI
 
       - name: Show APK outputs
         if: always()
